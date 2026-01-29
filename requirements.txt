@@ -1,0 +1,6 @@
+pynput
+pandas
+scikit-learn
+pystray
+pillow
+tk
